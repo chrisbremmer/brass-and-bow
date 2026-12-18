@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-brass-and-bow-0c478c51",
+  "title": "Brass and Bow",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-brass-and-bow-0c478c51-a.gbc",
+      "sha256": "0c478c51ed47535612b4868dc0be3120c60866dfd859cadd4ea9e2b39611ecf5",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Rhythm arcade"
+  ],
+  "description": "Every beat you give one cat comes from the other. Chase the apex bonus or let a forecast kick carry the pair back into sync.",
+  "controls": [
+    "Start to dance or retry after the curtain.",
+    "Tap B to lend left or A to lend right, once per letter.",
+    "Center the diamond before the gold bar runs out.",
+    "THEN shows the correction for a midair kick if you are centered."
+  ],
+  "instructions": "Land nine clockwork duets before losing three hearts. Earn all 15 stars by matching both the apex and the landing in acts two and three.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/brass-and-bow",
+  "tags": [
+    "Game jam"
+  ]
+}
